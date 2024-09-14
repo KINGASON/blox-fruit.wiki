@@ -1,1 +1,1 @@
-https://www.roblox.com//executor.Ripindra//
+https://www.gaming.com//executor.plasd2z3r4+yt5t
